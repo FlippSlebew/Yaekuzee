@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Untuk Destri 💗</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Pacifico&display=swap');
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Fredoka,sans-serif;color:#75445d;background:linear-gradient(135deg,#ffe7f1,#f8e5ff,#e6f7ff);overflow-x:hidden}
+button{font-family:inherit}
+#petals,#sparkles{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:10}
+.petal{position:absolute;top:-50px;animation:fall linear forwards;opacity:.8}
+@keyframes fall{to{transform:translateY(110vh) rotate(500deg)}}
+.wrap{max-width:900px;margin:auto;padding:20px}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center}
+.card{background:#ffffffc9;border:2px solid #fff;border-radius:38px;padding:38px 24px;box-shadow:0 25px 80px #b878a833;backdrop-filter:blur(12px);position:relative}
+.dolls{font-size:45px;letter-spacing:7px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,100%{transform:rotate(0)}50%{transform:rotate(2deg) scale(1.03)}}
+h1{font-family:Pacifico,cursive;font-size:clamp(45px,10vw,82px);color:#eb72a1;margin:12px 0}
+.sub{font-size:19px}
+.pill{display:inline-block;margin:15px 0;padding:9px 16px;border-radius:99px;background:#fff0f7;color:#d95f91}
+.btn{border:0;border-radius:999px;padding:14px 23px;background:linear-gradient(90deg,#ff82ae,#bd91ff);color:white;font-size:17px;font-weight:600;box-shadow:0 10px 25px #d37eaa40;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-4px) scale(1.03)}
+.section{margin:30px auto}
+.title{font-family:Pacifico,cursive;color:#dc709b;font-size:34px;text-align:center;margin:10px}
+.letter{background:#fff8fc;border:2px dashed #efb0c9;border-radius:27px;padding:25px;line-height:1.8;text-align:left}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.box{background:#fff9fc;border-radius:25px;padding:20px;text-align:center;box-shadow:0 8px 25px #b97c9b18;min-height:145px}
+.icon{font-size:45px}
+.surprise{display:none;text-align:center;padding:28px;border-radius:28px;background:linear-gradient(135deg,#fff1f7,#f3edff);margin-top:20px}
+.surprise.show{display:block;animation:zoom .7s}
+@keyframes zoom{from{transform:scale(.5);opacity:0}to{transform:scale(1);opacity:1}}
+.counter{font-size:28px;color:#df6c9c;font-weight:600}
+.music{position:fixed;right:18px;bottom:18px;z-index:20;width:58px;height:58px;border-radius:50%;border:0;background:#fff;color:#e66e9d;font-size:25px;box-shadow:0 8px 25px #8d5b7733;cursor:pointer}
+.big{font-size:clamp(60px,13vw,110px)}
+#final{display:none}
+#final.show{display:block}
+@media(max-width:650px){.grid{grid-template-columns:1fr 1fr}.card{padding:30px 18px}}
+</style>
+</head>
+<body>
+<div id="petals"></div><div id="sparkles"></div>
+<button class="music" id="music" onclick="toggleMusic()">🎵</button>
+
+<section class="hero wrap">
+ <div class="card">
+   <div class="dolls">🧸🌷🧸🌸🧸</div>
+   <div class="pill">💌 a tiny website made for one special girl</div>
+   <h1>Destri ♡</h1>
+   <p class="sub">Aku punya sesuatu buat kamu...</p>
+   <button class="btn" onclick="start()">✨ Buka kejutan ✨</button>
+   <p style="font-size:13px;opacity:.65">🎵 tekan tombol musik untuk memainkan lagu</p>
+ </div>
+</section>
+
+<main class="wrap" id="content" style="display:none">
+ <section class="section">
+   <div class="title">Untuk Destri 🌷</div>
+   <div class="letter">
+    <p>Hai Destri 💗</p>
+    <p>Aku bikin halaman kecil ini khusus buat kamu. Nggak perlu alasan besar, karena kadang seseorang memang pantas dibuatkan sesuatu yang manis hanya karena dia berarti.</p>
+    <p>Semoga setiap kali kamu melihat halaman ini, kamu ingat bahwa ada seseorang yang senang melihat kamu bahagia, tertawa, dan tetap jadi diri kamu sendiri.</p>
+    <p style="text-align:center;color:#df709b;font-weight:600">“Kalau senyum kamu punya rumah, semoga aku boleh tinggal di salah satu sudutnya.” 🥺🌸</p>
+   </div>
+ </section>
+
+ <section class="section">
+  <div class="title">Taman kecil buat kamu 🌸</div>
+  <div class="grid">
+   <div class="box"><div class="icon">🧸</div><b>Boneka penjaga</b><p>Dia ditugaskan menjaga senyum Destri 24/7.</p></div>
+   <div class="box"><div class="icon">🌷</div><b>Bunga virtual</b><p>Nggak akan layu, sama seperti perhatian yang tulus.</p></div>
+   <div class="box"><div class="icon">🦋</div><b>Kupu-kupu</b><p>Katanya muncul setiap kali nama Destri disebut.</p></div>
+   <div class="box"><div class="icon">🐰</div><b>Rabbit hug</b><p>Peluk virtual dulu. Gratis, tanpa batas.</p></div>
+   <div class="box"><div class="icon">🍓</div><b>Strawberry</b><p>Karena halaman ini harus punya sesuatu yang manis.</p></div>
+   <div class="box"><div class="icon">⭐</div><b>Bintang</b><p>Satu untuk setiap alasan kenapa kamu spesial.</p></div>
+  </div>
+ </section>
+
+ <section class="section card">
+  <div class="title">🎁 Kotak kejutan</div>
+  <p>Kamu belum boleh tahu isinya sebelum menekan tombol.</p>
+  <button class="btn" onclick="surprise()">🎀 BUKA!</button>
+  <div class="surprise" id="surprise">
+    <div class="big">🧸💐💗</div>
+    <h2>Surprise, Destri!</h2>
+    <p>Aku nggak punya seribu bunga asli di sini...</p>
+    <p><b>jadi aku kasih kamu satu taman penuh bunga digital. 🌷🌸🌼🌹</b></p>
+    <p>Dan satu pesan rahasia:</p>
+    <h2 style="color:#e76f9d">Kamu berharga. Jangan lupa itu. ♡</h2>
+  </div>
+ </section>
+
+ <section class="section card">
+  <div class="title">💗 Pertanyaan penting</div>
+  <p style="font-size:20px">Destri, mau nggak terus jadi bagian dari cerita ini?</p>
+  <button class="btn" onclick="yes()">💖 MAU</button>
+  <button class="btn" id="run" style="background:#d9c9d2" onclick="runAway()">🙈 Nanti</button>
+  <div id="final" class="surprise">
+    <div class="big">🥹💗🧸🌷</div>
+    <h2>YAY! ✨</h2>
+    <p>Jawaban kamu sudah disimpan di hati. Tidak bisa dihapus. 😌</p>
+    <p class="counter">Destri + Aku = ♡</p>
+  </div>
+ </section>
+
+ <section class="section" style="text-align:center">
+  <div class="dolls">🧸🌸🧸🌷🧸🌸🧸</div>
+  <p>Made with a ridiculous amount of love for Destri ♡</p>
+ </section>
+</main>
+
+<script>
+let audioCtx,playing=false,timer;
+const notes=[261.63,329.63,392,523.25,392,329.63,293.66,349.23,440,523.25,440,349.23];
+function playTone(freq,t){
+ const o=audioCtx.createOscillator(),g=audioCtx.createGain();
+ o.type="sine";o.frequency.value=freq;g.gain.setValueAtTime(.0001,audioCtx.currentTime+t);
+ g.gain.exponentialRampToValueAtTime(.09,audioCtx.currentTime+t+.04);
+ g.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+t+.45);
+ o.connect(g).connect(audioCtx.destination);o.start(audioCtx.currentTime+t);o.stop(audioCtx.currentTime+t+.5);
+}
+function toggleMusic(){
+ if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+ if(playing){clearInterval(timer);playing=false;document.getElementById("music").textContent="🎵";return}
+ playing=true;document.getElementById("music").textContent="⏸️";
+ let i=0; const loop=()=>{playTone(notes[i%notes.length],0);i++;};loop();timer=setInterval(loop,500);
+}
+function start(){document.getElementById("content").style.display="block";document.getElementById("content").scrollIntoView({behavior:"smooth"});flowers();toggleMusic()}
+function flowers(){
+ for(let i=0;i<35;i++){let p=document.createElement("div");p.className="petal";p.textContent=["🌸","🌷","🌼","💗","🦋"][Math.floor(Math.random()*5)];p.style.left=Math.random()*100+"vw";p.style.animationDuration=4+Math.random()*6+"s";p.style.animationDelay=Math.random()*3+"s";p.style.fontSize=16+Math.random()*20+"px";document.getElementById("petals").appendChild(p);setTimeout(()=>p.remove(),11000)}
+}
+function surprise(){document.getElementById("surprise").classList.add("show");burst()}
+function yes(){document.getElementById("final").classList.add("show");burst(50)}
+function runAway(){let b=document.getElementById("run");b.textContent=["Yakin? 🥺","Coba lagi 😭","Hehe jangan 😳","Klik MAU aja 💗"][Math.floor(Math.random()*4)];b.style.transform=`translate(${Math.random()*160-80}px,${Math.random()*80-40}px)`}
+function burst(n=25){for(let i=0;i<n;i++){let x=document.createElement("div");x.textContent=["💗","🌸","✨","🧸","🌷"][i%5];x.style.position="fixed";x.style.left="50%";x.style.top="50%";x.style.zIndex=99;x.style.fontSize="25px";x.style.pointerEvents="none";let dx=Math.random()*700-350,dy=Math.random()*700-350;x.animate([{transform:"translate(0,0) scale(.5)",opacity:1},{transform:`translate(${dx}px,${dy}px) rotate(360deg)`,opacity:0}],{duration:1200+Math.random()*700,easing:"cubic-bezier(.2,.8,.2,1)"});document.body.appendChild(x);setTimeout(()=>x.remove(),2000)}}
+</script>
+</body>
+</html>
